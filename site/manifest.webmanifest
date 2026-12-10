@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "CNDS Image Print Studio",
+  "short_name": "CNDS 打印工作台",
+  "description": "本地图片精确尺寸拼版与高清 A4 打印工作台",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f6f3",
+  "theme_color": "#2a5540",
+  "icons": [
+    {"src":"icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
+    {"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}
+  ]
+}
